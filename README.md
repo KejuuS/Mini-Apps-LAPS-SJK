@@ -60,6 +60,6 @@ test/              # tes aturan dan API
 
 ## API
 
-GET `/api/aturan` untuk mengambil daftar dan alur tahapan
-GET `/api/perkara` untuk mengambil semua perkara dan riwayatnya
-PATCH `/api/perkara/:id/tahap` untuk pindah tahapan, isinya `{ dari, ke, catatan }`
+- GET `/api/aturan` untuk mengambil daftar dan alur tahapan
+- GET `/api/perkara` untuk mengambil semua perkara dan riwayatnya
+- PATCH `/api/perkara/:id/tahap` untuk pindah tahapan, isinya `{ dari, ke, catatan }`
