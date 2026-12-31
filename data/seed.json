@@ -1,0 +1,160 @@
+[
+  {
+    "id": "1",
+    "kode": "PRK-2026-001",
+    "judul": "Sengketa klaim asuransi kesehatan",
+    "pihak": "Azkal Azkia vs PT Allianz",
+    "pic": "Hary Capri",
+    "tahap": "Registrasi",
+    "riwayat": [
+      {
+        "dari": null,
+        "ke": "Registrasi",
+        "catatan": "Permohonan diterima dan didaftarkan.",
+        "pic": "Hary Capri",
+        "waktu": "2026-12-14T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "kode": "PRK-2026-002",
+    "judul": "Keberatan biaya administrasi debit bank",
+    "pihak": "Andi Atthalah vs PT BNI46",
+    "pic": "Agus Priyono",
+    "tahap": "Mediasi",
+    "riwayat": [
+      {
+        "dari": null,
+        "ke": "Registrasi",
+        "catatan": "Permohonan diterima dan didaftarkan.",
+        "pic": "Agus Priyono",
+        "waktu": "2026-11-24T00:00:00.000Z"
+      },
+      {
+        "dari": "Registrasi",
+        "ke": "Mediasi",
+        "catatan": "Dokumen lengkap, mediator telah ditunjuk.",
+        "pic": "Agus Priyono",
+        "waktu": "2026-12-02T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "kode": "PRK-2026-003",
+    "judul": "Transaksi kartu kredit tidak dikenal",
+    "pihak": "Siti Rahma vs PT Bank BCA",
+    "pic": "Dewi Lestari",
+    "tahap": "Ajudikasi",
+    "riwayat": [
+      {
+        "dari": null,
+        "ke": "Registrasi",
+        "catatan": "Permohonan diterima dan didaftarkan.",
+        "pic": "Dewi Lestari",
+        "waktu": "2026-10-12T00:00:00.000Z"
+      },
+      {
+        "dari": "Registrasi",
+        "ke": "Mediasi",
+        "catatan": "Para pihak setuju menjalani mediasi.",
+        "pic": "Dewi Lestari",
+        "waktu": "2026-10-20T00:00:00.000Z"
+      },
+      {
+        "dari": "Mediasi",
+        "ke": "Ajudikasi",
+        "catatan": "Mediasi tidak mencapai kesepakatan.",
+        "pic": "Dewi Lestari",
+        "waktu": "2026-11-17T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "kode": "PRK-2026-004",
+    "judul": "Penarikan rumah jaminan kredit",
+    "pihak": "Richard Suwiko vs PT Bank Mandiri",
+    "pic": "Rina Wulandari",
+    "tahap": "Keputusan",
+    "riwayat": [
+      {
+        "dari": null,
+        "ke": "Registrasi",
+        "catatan": "Permohonan diterima dan didaftarkan.",
+        "pic": "Rina Wulandari",
+        "waktu": "2026-09-07T00:00:00.000Z"
+      },
+      {
+        "dari": "Registrasi",
+        "ke": "Mediasi",
+        "catatan": "Jadwal mediasi pertama ditetapkan.",
+        "pic": "Rina Wulandari",
+        "waktu": "2026-09-15T00:00:00.000Z"
+      },
+      {
+        "dari": "Mediasi",
+        "ke": "Ajudikasi",
+        "catatan": "Para pihak sepakat melanjutkan ke ajudikasi.",
+        "pic": "Rina Wulandari",
+        "waktu": "2026-10-13T00:00:00.000Z"
+      },
+      {
+        "dari": "Ajudikasi",
+        "ke": "Keputusan",
+        "catatan": "Pemeriksaan selesai, putusan sedang disusun.",
+        "pic": "Rina Wulandari",
+        "waktu": "2026-12-08T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "kode": "PRK-2026-005",
+    "judul": "Kredit Macet",
+    "pihak": "Emmanuel Garcia vs PT Bank Rakyat Indonesia",
+    "pic": "Agus Priyono",
+    "tahap": "Selesai",
+    "riwayat": [
+      {
+        "dari": null,
+        "ke": "Registrasi",
+        "catatan": "Permohonan diterima dan didaftarkan.",
+        "pic": "Agus Priyono",
+        "waktu": "2026-09-21T00:00:00.000Z"
+      },
+      {
+        "dari": "Registrasi",
+        "ke": "Mediasi",
+        "catatan": "Mediator ditunjuk dan undangan dikirim.",
+        "pic": "Agus Priyono",
+        "waktu": "2026-09-29T00:00:00.000Z"
+      },
+      {
+        "dari": "Mediasi",
+        "ke": "Selesai",
+        "catatan": "Tercapai kesepakatan perdamaian.",
+        "pic": "Agus Priyono",
+        "waktu": "2026-10-27T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "kode": "PRK-2026-006",
+    "judul": "Penagihan pinjaman online",
+    "pihak": "Carin Gunawan vs PT Kredivo",
+    "pic": "Dewi Lestari",
+    "tahap": "Registrasi",
+    "riwayat": [
+      {
+        "dari": null,
+        "ke": "Registrasi",
+        "catatan": "Permohonan diterima dan didaftarkan.",
+        "pic": "Dewi Lestari",
+        "waktu": "2026-12-21T00:00:00.000Z"
+      }
+    ]
+  }
+]

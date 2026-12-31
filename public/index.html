@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar Perkara</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Daftar Perkara</h1>
+    <div class="filters">
+      <label>Cari
+        <input type="search" id="search" placeholder="Nomor, judul, pihak, atau PIC">
+      </label>
+      <label>Tahapan
+        <select id="tahap-filter"><option value="">Semua tahapan</option></select>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <section class="daftarPerkara" aria-label="Daftar perkara">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Perkara</th>
+            <th scope="col">Tahapan saat ini</th>
+            <th scope="col">PIC</th>
+            <th scope="col">Ubah tahapan</th>
+            <th scope="col">Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="semuaBaris"></tbody>
+      </table>
+      <p id="empty" class="empty" role="status">Memuat data…</p>
+    </section>
+
+    <aside id="riwayat" aria-labelledby="riwayat-title" tabindex="-1">
+      <h2 id="riwayat-title">Riwayat perubahan</h2>
+      <p id="riwayat-perkara" class="muted">Pilih “Riwayat” pada salah satu perkara.</p>
+      <ol id="riwayat-list"></ol>
+    </aside>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

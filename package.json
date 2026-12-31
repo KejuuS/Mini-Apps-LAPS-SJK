@@ -1,0 +1,18 @@
+{
+  "name": "mini-apps-laps-sjk",
+  "version": "1.0.0",
+  "description": "Mini app daftar perkara dengan perubahan tahapan dan riwayat",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/aturan.test.js test/api.test.js"
+  },
+  "engines": {
+    "node": ">=18.11"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
